@@ -1,0 +1,346 @@
+Reading pref.tcl
+
+# 2024.1
+
+# do regress.do
+=== RUN rhalf1_seed1 ===
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=1" "+SEED=1" 
+# Start time: 10:25:45 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# //  Questa Sim-64
+# //  Version 2024.1 win64 Feb  1 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=181 reads=152 reset_discarded=29 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 6394500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf1_seed2 ===
+# End time: 10:25:45 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=1" "+SEED=2" 
+# Start time: 10:25:45 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=196 reads=166 reset_discarded=30 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 6412500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf1_seed3 ===
+# End time: 10:25:46 on Dec 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=1" "+SEED=3" 
+# Start time: 10:25:46 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=187 reads=159 reset_discarded=28 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 6354500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf2_seed1 ===
+# End time: 10:25:46 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=2" "+SEED=1" 
+# Start time: 10:25:46 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=229 reads=199 reset_discarded=30 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 6560500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf2_seed2 ===
+# End time: 10:25:47 on Dec 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=2" "+SEED=2" 
+# Start time: 10:25:47 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=234 reads=202 reset_discarded=32 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 6576500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf2_seed3 ===
+# End time: 10:25:48 on Dec 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=2" "+SEED=3" 
+# Start time: 10:25:48 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=234 reads=204 reset_discarded=30 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 6520500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf3_seed1 ===
+# End time: 10:25:49 on Dec 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=3" "+SEED=1" 
+# Start time: 10:25:49 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=266 reads=236 reset_discarded=30 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 6756500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf3_seed2 ===
+# End time: 10:25:51 on Dec 18,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=3" "+SEED=2" 
+# Start time: 10:25:51 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=268 reads=236 reset_discarded=32 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 6774500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf3_seed3 ===
+# End time: 10:25:52 on Dec 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=3" "+SEED=3" 
+# Start time: 10:25:52 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=279 reads=248 reset_discarded=31 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 6702500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf7_seed1 ===
+# End time: 10:25:54 on Dec 18,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=7" "+SEED=1" 
+# Start time: 10:25:54 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=279 reads=248 reset_discarded=31 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 9058500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf7_seed2 ===
+# End time: 10:25:56 on Dec 18,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=7" "+SEED=2" 
+# Start time: 10:25:56 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=281 reads=249 reset_discarded=32 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 9114500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf7_seed3 ===
+# End time: 10:25:57 on Dec 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=7" "+SEED=3" 
+# Start time: 10:25:57 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=278 reads=246 reset_discarded=32 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 9030500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf11_seed1 ===
+# End time: 10:25:59 on Dec 18,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=11" "+SEED=1" 
+# Start time: 10:25:59 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=225 reads=193 reset_discarded=32 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 13090500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf11_seed2 ===
+# End time: 10:26:00 on Dec 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=11" "+SEED=2" 
+# Start time: 10:26:00 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=222 reads=190 reset_discarded=32 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 13090500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf11_seed3 ===
+# End time: 10:26:02 on Dec 18,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=11" "+SEED=3" 
+# Start time: 10:26:02 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=225 reads=193 reset_discarded=32 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 13002500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf20_seed1 ===
+# End time: 10:26:04 on Dec 18,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=20" "+SEED=1" 
+# Start time: 10:26:04 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=176 reads=144 reset_discarded=32 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 22080500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf20_seed2 ===
+# End time: 10:26:05 on Dec 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=20" "+SEED=2" 
+# Start time: 10:26:05 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=172 reads=140 reset_discarded=32 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 22120500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf20_seed3 ===
+# End time: 10:26:06 on Dec 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=20" "+SEED=3" 
+# Start time: 10:26:06 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=171 reads=139 reset_discarded=32 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 22000500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf50_seed1 ===
+# End time: 10:26:07 on Dec 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=50" "+SEED=1" 
+# Start time: 10:26:07 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=136 reads=104 reset_discarded=32 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 52400500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf50_seed2 ===
+# End time: 10:26:07 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=50" "+SEED=2" 
+# Start time: 10:26:07 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=137 reads=105 reset_discarded=32 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 52400500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+=== RUN rhalf50_seed3 ===
+# End time: 10:26:08 on Dec 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -c -coverage -onfinish stop work.tb_async_fifo "+RHALF=50" "+SEED=3" 
+# Start time: 10:26:08 on Dec 18,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.tb_async_fifo(fast)
+# Loading work.async_fifo(fast)
+# PASS writes=135 reads=103 reset_discarded=32 midtraffic_resets=1 occupancy_cov=100.0%
+# ** Note: $finish    : ../tb/tb_async_fifo.sv(171)
+#    Time: 52500500 ps  Iteration: 1  Instance: /tb_async_fifo
+# Break at ../tb/tb_async_fifo.sv line 171
+# Stopped at ../tb/tb_async_fifo.sv line 171
+# End time: 10:26:08 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ../results/cov_rhalf11_seed1.ucdb ../results/cov_rhalf11_seed2.ucdb ../results/cov_rhalf11_seed3.ucdb ../results/cov_rhalf1_seed1.ucdb ../results/cov_rhalf1_seed2.ucdb ../results/cov_rhalf1_seed3.ucdb ../results/cov_rhalf20_seed1.ucdb ../results/cov_rhalf20_seed2.ucdb ../results/cov_rhalf20_seed3.ucdb ../results/cov_rhalf2_seed1.ucdb ../results/cov_rhalf2_seed2.ucdb ../results/cov_rhalf2_seed3.ucdb ../results/cov_rhalf3_seed1.ucdb ../results/cov_rhalf3_seed2.ucdb ../results/cov_rhalf3_seed3.ucdb ../results/cov_rhalf50_seed1.ucdb ../results/cov_rhalf50_seed2.ucdb ../results/cov_rhalf50_seed3.ucdb ../results/cov_rhalf7_seed1.ucdb ../results/cov_rhalf7_seed2.ucdb ../results/cov_rhalf7_seed3.ucdb
+# 0
+QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+Start time: 10:26:08 on Dec 18,2026
+vcover merge ../results/merged.ucdb ../results/cov_rhalf11_seed1.ucdb ../results/cov_rhalf11_seed2.ucdb ../results/cov_rhalf11_seed3.ucdb ../results/cov_rhalf1_seed1.ucdb ../results/cov_rhalf1_seed2.ucdb ../results/cov_rhalf1_seed3.ucdb ../results/cov_rhalf20_seed1.ucdb ../results/cov_rhalf20_seed2.ucdb ../results/cov_rhalf20_seed3.ucdb ../results/cov_rhalf2_seed1.ucdb ../results/cov_rhalf2_seed2.ucdb ../results/cov_rhalf2_seed3.ucdb ../results/cov_rhalf3_seed1.ucdb ../results/cov_rhalf3_seed2.ucdb ../results/cov_rhalf3_seed3.ucdb ../results/cov_rhalf50_seed1.ucdb ../results/cov_rhalf50_seed2.ucdb ../results/cov_rhalf50_seed3.ucdb ../results/cov_rhalf7_seed1.ucdb ../results/cov_rhalf7_seed2.ucdb ../results/cov_rhalf7_seed3.ucdb 
+QuestaSim-64 vcover 2024.1 Coverage Utility 2024.02 Feb  1 2024
+Merging file ../results/cov_rhalf11_seed1.ucdb
+Merging file ../results/cov_rhalf11_seed2.ucdb
+Merging file ../results/cov_rhalf11_seed3.ucdb
+Merging file ../results/cov_rhalf1_seed1.ucdb
+Merging file ../results/cov_rhalf1_seed2.ucdb
+Merging file ../results/cov_rhalf1_seed3.ucdb
+Merging file ../results/cov_rhalf20_seed1.ucdb
+Merging file ../results/cov_rhalf20_seed2.ucdb
+Merging file ../results/cov_rhalf20_seed3.ucdb
+Merging file ../results/cov_rhalf2_seed1.ucdb
+Merging file ../results/cov_rhalf2_seed2.ucdb
+Merging file ../results/cov_rhalf2_seed3.ucdb
+Merging file ../results/cov_rhalf3_seed1.ucdb
+Merging file ../results/cov_rhalf3_seed2.ucdb
+Merging file ../results/cov_rhalf3_seed3.ucdb
+Merging file ../results/cov_rhalf50_seed1.ucdb
+Merging file ../results/cov_rhalf50_seed2.ucdb
+Merging file ../results/cov_rhalf50_seed3.ucdb
+Merging file ../results/cov_rhalf7_seed1.ucdb
+Merging file ../results/cov_rhalf7_seed2.ucdb
+Merging file ../results/cov_rhalf7_seed3.ucdb
+Writing merged result to ../results/merged.ucdb
+
+End time: 10:26:09 on Dec 18,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 0
+=== REGRESSION DONE ===
+#  quit -f

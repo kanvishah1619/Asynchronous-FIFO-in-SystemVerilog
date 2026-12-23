@@ -1,0 +1,525 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /tb_async_fifo/dut/write_reset
+=== Design Unit: work.reset_sync
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_async_fifo/dut/write_reset
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/reset_sync.sv
+------------------------------------IF Branch------------------------------------
+    5                                        336     Count coming in to IF
+    5               1                        168     
+    6               1                        168     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       3         3         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_async_fifo/dut/write_reset --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/reset_sync.sv
+    4               1                        336     
+    5               1                        168     
+    6               1                        168     
+
+=================================================================================
+=== Instance: /tb_async_fifo/dut/read_reset
+=== Design Unit: work.reset_sync
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_async_fifo/dut/read_reset
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/reset_sync.sv
+------------------------------------IF Branch------------------------------------
+    5                                        336     Count coming in to IF
+    5               1                        168     
+    6               1                        168     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       3         3         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_async_fifo/dut/read_reset --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/reset_sync.sv
+    4               1                        336     
+    5               1                        168     
+    6               1                        168     
+
+=================================================================================
+=== Instance: /tb_async_fifo/dut/to_reader
+=== Design Unit: work.gray_sync
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_async_fifo/dut/to_reader
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/gray_sync.sv
+------------------------------------IF Branch------------------------------------
+    10                                      6414     Count coming in to IF
+    10              1                        180     
+    13              1                       6234     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       5         5         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_async_fifo/dut/to_reader --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/gray_sync.sv
+    9               1                       6414     
+    11              1                        180     
+    12              1                        180     
+    14              1                       6234     
+    15              1                       6234     
+
+=================================================================================
+=== Instance: /tb_async_fifo/dut/to_writer
+=== Design Unit: work.gray_sync
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_async_fifo/dut/to_writer
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/gray_sync.sv
+------------------------------------IF Branch------------------------------------
+    10                                      6110     Count coming in to IF
+    10              1                        168     
+    13              1                       5942     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       5         5         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_async_fifo/dut/to_writer --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/gray_sync.sv
+    9               1                       6110     
+    11              1                        168     
+    12              1                        168     
+    14              1                       5942     
+    15              1                       5942     
+
+=================================================================================
+=== Instance: /tb_async_fifo/dut/writer
+=== Design Unit: work.fifo_write_ctrl
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_async_fifo/dut/writer
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/fifo_write_ctrl.sv
+------------------------------------IF Branch------------------------------------
+    22                                      8761     Count coming in to IF
+    22              1                        168     
+    26              1                       8593     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      4         4         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_async_fifo/dut/writer --
+
+  File ../rtl/fifo_write_ctrl.sv
+----------------Focused Expression View-----------------
+Line       16 Item    1  ((~full && wrst_n) && w_en)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       29 Item    1  (gray_next == (rgray_sync2 ^ 24))
+Expression totals: 1 of 1 input term covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      10        10         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_async_fifo/dut/writer --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/fifo_write_ctrl.sv
+    16              1                       7507     
+    18              1                       8101     
+    19              1                       7428     
+    21              1                       8761     
+    23              1                        168     
+    24              1                        168     
+    25              1                        168     
+    27              1                       8593     
+    28              1                       8593     
+    29              1                       8593     
+
+=================================================================================
+=== Instance: /tb_async_fifo/dut/reader
+=== Design Unit: work.fifo_read_ctrl
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_async_fifo/dut/reader
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/fifo_read_ctrl.sv
+------------------------------------IF Branch------------------------------------
+    18                                      8276     Count coming in to IF
+    18              1                        168     
+    22              1                       8108     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      4         4         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_async_fifo/dut/reader --
+
+  File ../rtl/fifo_read_ctrl.sv
+----------------Focused Expression View-----------------
+Line       12 Item    1  ((~empty && rrst_n) && r_en)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       25 Item    1  (gray_next == wgray_sync2)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      10        10         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_async_fifo/dut/reader --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/fifo_read_ctrl.sv
+    12              1                       8266     
+    14              1                       6948     
+    15              1                       6006     
+    17              1                       8276     
+    19              1                        168     
+    20              1                        168     
+    21              1                        168     
+    23              1                       8108     
+    24              1                       8108     
+    25              1                       8108     
+
+=================================================================================
+=== Instance: /tb_async_fifo/dut/storage
+=== Design Unit: work.fifo_mem
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         4         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_async_fifo/dut/storage
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/fifo_mem.sv
+------------------------------------IF Branch------------------------------------
+    10                                      6590     Count coming in to IF
+    10              1                       4511     
+                                            2079     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    13                                      5832     Count coming in to IF
+    13              1                       3856     
+                                            1976     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       4         4         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_async_fifo/dut/storage --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/fifo_mem.sv
+    9               1                       6590     
+    10              1                       4511     
+    12              1                       5832     
+    13              1                       3856     
+
+=================================================================================
+=== Instance: /tb_async_fifo/write_checks
+=== Design Unit: work.fifo_assertions
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       5         5         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/tb_async_fifo/write_checks/check_reset
+                     ../tb/fifo_assertions.sv(7)
+                                                        0         21
+/tb_async_fifo/write_checks/check_step
+                     ../tb/fifo_assertions.sv(13)
+                                                        0         21
+/tb_async_fifo/write_checks/check_gray
+                     ../tb/fifo_assertions.sv(16)
+                                                        0         21
+/tb_async_fifo/write_checks/check_transition
+                     ../tb/fifo_assertions.sv(19)
+                                                        0         21
+/tb_async_fifo/write_checks/known
+                     ../tb/fifo_assertions.sv(22)
+                                                        0         21
+
+=================================================================================
+=== Instance: /tb_async_fifo/read_checks
+=== Design Unit: work.fifo_assertions
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       5         5         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/tb_async_fifo/read_checks/check_reset
+                     ../tb/fifo_assertions.sv(7)
+                                                        0         21
+/tb_async_fifo/read_checks/check_step
+                     ../tb/fifo_assertions.sv(13)
+                                                        0         21
+/tb_async_fifo/read_checks/check_gray
+                     ../tb/fifo_assertions.sv(16)
+                                                        0         21
+/tb_async_fifo/read_checks/check_transition
+                     ../tb/fifo_assertions.sv(19)
+                                                        0         21
+/tb_async_fifo/read_checks/known
+                     ../tb/fifo_assertions.sv(22)
+                                                        0         21
+
+=================================================================================
+=== Instance: /tb_async_fifo
+=== Design Unit: work.tb_async_fifo
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses          1        na        na        na
+            Covergroup Bins          4         4         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /tb_async_fifo/occupancy_cg                     100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_count                               100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_async_fifo/occupancy        100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_count                               100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin empty_slot                                    606          1          -    Covered              
+        bin partial                                      6488          1          -    Covered              
+        bin near_full                                     831          1          -    Covered              
+        bin at_capacity                                   442          1          -    Covered              
+
+Directive Coverage:
+    Directives                       4         4         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/tb_async_fifo/blocked_write             tb_async_fifo Verilog  SVA  ../tb/tb_async_fifo.sv(36)
+                                                                              2590 Covered   
+/tb_async_fifo/blocked_read              tb_async_fifo Verilog  SVA  ../tb/tb_async_fifo.sv(37)
+                                                                              3479 Covered   
+/tb_async_fifo/write_wrap                tb_async_fifo Verilog  SVA  ../tb/tb_async_fifo.sv(38)
+                                                                               258 Covered   
+/tb_async_fifo/read_wrap                 tb_async_fifo Verilog  SVA  ../tb/tb_async_fifo.sv(39)
+                                                                               223 Covered   
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /tb_async_fifo/occupancy_cg                     100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_count                               100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_async_fifo/occupancy        100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_count                               100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin empty_slot                                    606          1          -    Covered              
+        bin partial                                      6488          1          -    Covered              
+        bin near_full                                     831          1          -    Covered              
+        bin at_capacity                                   442          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/tb_async_fifo/blocked_write             tb_async_fifo Verilog  SVA  ../tb/tb_async_fifo.sv(36)
+                                                                              2590 Covered   
+/tb_async_fifo/blocked_read              tb_async_fifo Verilog  SVA  ../tb/tb_async_fifo.sv(37)
+                                                                              3479 Covered   
+/tb_async_fifo/write_wrap                tb_async_fifo Verilog  SVA  ../tb/tb_async_fifo.sv(38)
+                                                                               258 Covered   
+/tb_async_fifo/read_wrap                 tb_async_fifo Verilog  SVA  ../tb/tb_async_fifo.sv(39)
+                                                                               223 Covered   
+
+TOTAL DIRECTIVE COVERAGE: 100.00%  COVERS: 4
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/tb_async_fifo/write_checks/check_reset
+                     ../tb/fifo_assertions.sv(7)
+                                                        0         21
+/tb_async_fifo/write_checks/check_step
+                     ../tb/fifo_assertions.sv(13)
+                                                        0         21
+/tb_async_fifo/write_checks/check_gray
+                     ../tb/fifo_assertions.sv(16)
+                                                        0         21
+/tb_async_fifo/write_checks/check_transition
+                     ../tb/fifo_assertions.sv(19)
+                                                        0         21
+/tb_async_fifo/write_checks/known
+                     ../tb/fifo_assertions.sv(22)
+                                                        0         21
+/tb_async_fifo/read_checks/check_reset
+                     ../tb/fifo_assertions.sv(7)
+                                                        0         21
+/tb_async_fifo/read_checks/check_step
+                     ../tb/fifo_assertions.sv(13)
+                                                        0         21
+/tb_async_fifo/read_checks/check_gray
+                     ../tb/fifo_assertions.sv(16)
+                                                        0         21
+/tb_async_fifo/read_checks/check_transition
+                     ../tb/fifo_assertions.sv(19)
+                                                        0         21
+/tb_async_fifo/read_checks/known
+                     ../tb/fifo_assertions.sv(22)
+                                                        0         21
+
+Total Coverage By Instance (filtered view): 100.00%
+
